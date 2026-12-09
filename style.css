@@ -1,0 +1,59 @@
+body{
+    margin: 0;
+    background-color: #dbdcca;
+    color:#383d3b ;
+}
+#card{
+    background-color: #d7d9b1;
+    width: 500px;
+    margin: auto;
+    padding-bottom: 40px;
+    margin-top: 100px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 7px #b9bd71;
+
+}
+
+#countlabel{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: 'Times New Roman', Times, serif;
+    padding-bottom: 20px;
+}
+#btncontainer{
+    text-align: center;
+}
+.btn{
+    padding: 10px 20px;
+    color: #e7e2d4;
+    font-size: 1.5em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+.btn:hover{
+    background-color: rgb(19, 120, 166);
+}
+#decreasebtn{
+    background-color:#c81d25;
+    border-radius: 10px;
+    border: none;
+}
+#decreasebtn:hover{
+    background-color: #9b040c;
+}
+#resetbtn{
+    background-color: #22aed1;
+    border: none;
+}
+#resetbtn:hover{
+    background-color: #0290b4;
+}
+#increasebtn{
+    background-color: #29bf12;
+    border: none;
+}
+#increasebtn:hover{
+    background-color: #179f02;
+}
